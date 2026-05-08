@@ -1,0 +1,7 @@
+.nav-item.active {
+    background-color: transparent;
+}
+
+.dropdown-menu {
+    min-width: 300px;
+}
